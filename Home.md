@@ -1,1 +1,1 @@
-Welcome to the phonegap-estimotebeacons wiki!
+- [Troubleshooting guide](https://github.com/kdzwinel/phonegap-estimotebeacons/wiki/Troubleshooting-guide)
