@@ -1,6 +1,6 @@
 1) Are you using Estimote beacons? (These are only supported devices.)
 
-2) Do you have physical devices or are you using 'virtual' ones? (There are some issues with virtual devices.)
+2) Do you have physical devices or are you using 'virtual' ones? (There are issues detecting virtual beacons created using official Estimote app. However, if you create a virtual beacon using [startVirtualBeacon](https://github.com/kdzwinel/phonegap-estimotebeacons#startvirtualbeacon) method it should be detectable to all apps based on this plugin.)
 
 3) What mobile devices are you using to test? (Only Bluetooth 4.0-compatible devices will work.)
 
