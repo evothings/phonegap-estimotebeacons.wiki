@@ -10,7 +10,7 @@
 
 6) Have you tried running [example app included](https://github.com/kdzwinel/phonegap-estimotebeacons/tree/master/examples/beacon-finder) to this PhoneGap plugin? Does it work?
 
-7) After app was first installed, has it requested access to 'location services' ([example](http://b2b.cbsimg.net/blogs/e_ios_location_services.png))? Have you accepted this request? If not, please enable access to location services manually via 'settings'.
+7) After app was first installed, has it requested access to 'location services' ([example](https://i.imgur.com/mwEW3x3.png))? Have you accepted this request? If not, please enable access to location services manually via 'settings'.
 
 8) Are there any errors in the XCode while deploying?
 
