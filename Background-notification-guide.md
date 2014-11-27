@@ -18,11 +18,11 @@ To ask the user for permission to display local notifications, call this functio
 
 Typically you can do this in the 'deviceready' event handler. Here is an example asking for permission for ranging beacons in background and displaying notifications:
 
-   document.addEventListener('deviceready', function() 
-   { 
-       EstimoteBeacons.requestAlwaysAuthorization()
-       window.plugin.notification.local.promptForPermission()
-   })
+    document.addEventListener('deviceready', function() 
+    { 
+        EstimoteBeacons.requestAlwaysAuthorization()
+        window.plugin.notification.local.promptForPermission()
+    })
 
 To display a notification use the following code, here we also check the mAppInBackground variable to only display the notification when the app is in the background:
 
