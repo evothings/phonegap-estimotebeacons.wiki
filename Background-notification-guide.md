@@ -34,7 +34,7 @@ To display a notification use the following code, here we also check the mAppInB
             {
                 message: 'Region state: ' + regionState.state,
                 sound: null 
-            });
+            })
         }
     }
 
