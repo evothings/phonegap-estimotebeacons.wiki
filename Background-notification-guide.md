@@ -59,7 +59,11 @@ https://community.estimote.com/hc/communities/public/questions/200474948-keep-ra
 
 http://stackoverflow.com/questions/24062509/location-services-not-working-in-ios-8 (discussion of running location services in the background - the techniques mentioned here are implemented in the Beacon Finder example app - but no background notifications are used, there will be another example app for that)
 
-https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/iPhoneOSKeys.html (documentation of keys available for use in the Info.plist file)
+https://community.estimote.com/hc/en-us/articles/201050498-How-iOS-notifications-are-received-in-the-background- (mention of 5 second ranging in the background)
+
+https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/iPhoneOSKeys.html (iOS documentation of keys available for use in the Info.plist file)
+
+https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/BackgroundExecution/BackgroundExecution.html (iOS documentation of background processing)
 
 ## TODO
 
