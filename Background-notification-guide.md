@@ -1,5 +1,7 @@
 The Estimote plugin has been tested with local notifications when the app is running in the background. This has been tested working on Android 4.4 and on iOS 8 and iOS 7.
 
+## Using the notification plugin
+
 The following notification plugin has been used: 
 
 https://github.com/divineprog/cordova-plugin-local-notifications/tree/evothings-master
@@ -42,8 +44,24 @@ If notifications does not work (or if ranging does not work), check the permissi
 
 Note that on iOS, background notifications only work when monitoring, not when ranging (ranging only works when the app is in the foreground).
 
-Links:
+Update: Ranging should happen for 5 seconds when in the background and monitoring triggers. TODO: Test this.
+
+## iOS background processing
 
 http://developer.radiusnetworks.com/2013/11/13/ibeacon-monitoring-in-the-background-and-foreground.html
-http://stackoverflow.com/questions/21438738/estimote-didrangebeacons-not-called-when-in-background
+(analysis of beacon monitoring)
+
+http://stackoverflow.com/questions/21438738/estimote-didrangebeacons-not-called-when-in-background (mentions the 5 seconds ranging behaviour)
+
+https://community.estimote.com/hc/en-us/articles/203253193-Launching-notifications-in-iOS-when-the-app-is-killed (application:willFinishLaunchingWithOptions: returns YES in Cordova)
+
+https://community.estimote.com/hc/communities/public/questions/200474948-keep-ranging-while-in-background (forum thread)
+
+http://stackoverflow.com/questions/24062509/location-services-not-working-in-ios-8 (discussion of running location services in the background - the techniques mentioned here are implemented in the Beacon Finder example app - but no background notifications are used, there will be another example app for that)
+
+https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/iPhoneOSKeys.html (documentation of keys available for use in the Info.plist file)
+
+## TODO
+
+Could be useful to  function to access [CLLocationManager locationServicesEnabled] (see sample code in this thread http://stackoverflow.com/questions/24678379/why-doesnt-it-find-my-beacons)
 
