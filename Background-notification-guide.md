@@ -41,3 +41,9 @@ To display a notification use the following code, here we also check the mAppInB
 If notifications does not work (or if ranging does not work), check the permission settings of the app. The permissions request calls from JavaScript may not apply all the time.
 
 Note that on iOS, background notifications only work when monitoring, not when ranging (ranging only works when the app is in the foreground).
+
+Links:
+
+http://developer.radiusnetworks.com/2013/11/13/ibeacon-monitoring-in-the-background-and-foreground.html
+http://stackoverflow.com/questions/21438738/estimote-didrangebeacons-not-called-when-in-background
+
