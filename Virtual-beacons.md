@@ -25,7 +25,7 @@ Example that starts advertising:
         function(errorMessage) {
             console.log('Error starting beacon: ' + errorMessage) })
 
-Now you can run an Estimote Beacon scanning app on another device and your iPhone should be detected. Remember to use the same UUID.
+Now you can run an Estimote Beacon scanning app on another device and your iPhone should be detected. Remember to use the same UUID when ranging/monitoring as the one used in the call to startAdvertisingAsBeacon.
 
 Function stopAdvertisingAsBeacon stops advertising:
 
