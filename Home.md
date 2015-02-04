@@ -1,4 +1,4 @@
 - [Troubleshooting guide](https://github.com/kdzwinel/phonegap-estimotebeacons/wiki/Troubleshooting-guide)
 - [Fluctuation and precision of the distance measurements](https://github.com/kdzwinel/phonegap-estimotebeacons/wiki/Fluctuation-and-precision-of-the-distance-measurements)
-- [Virtual beacons - Use your iPhone as an Estimote Beacon](https://github.com/evothings/phonegap-estimotebeacons/wiki/Virtual-beacons)
+- [Virtual beacons - use your iPhone as an Estimote Beacon](https://github.com/evothings/phonegap-estimotebeacons/wiki/Virtual-beacons)
 - [Background notification guide](https://github.com/evothings/phonegap-estimotebeacons/wiki/Background-notification-guide)
