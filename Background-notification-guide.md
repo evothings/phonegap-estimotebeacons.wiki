@@ -1,3 +1,5 @@
+**Note that this page contains code snippets for an old version of the notification plugin. Code examp,le should be updated to current version.**
+
 The Estimote plugin has been tested with local notifications when the app is running in the background. This has been tested working on Android 4.4 and on iOS 8 and iOS 7.
 
 ## Using the notification plugin
